@@ -22,3 +22,5 @@ jobs:
         run: python3 scripts/workflow_audit.py
       - name: Parse JavaScript
         run: node --check docs/app.js
+      - name: Smoke-test the no-AI toolkit without network access
+        run: python3 scripts/test_no_ai_toolkit.py
