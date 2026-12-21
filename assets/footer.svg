@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="82" viewBox="0 0 1000 82">
+<path d="M24 22H976" stroke="#4b6579" stroke-opacity=".5"/>
+<text x="24" y="54" font-family="monospace" font-size="15" fill="#7f9bab" letter-spacing="2">CIZEN / SYSTEMS ONLINE</text>
+<circle cx="951" cy="49" r="6" fill="#5bbdad"><animate attributeName="opacity" values=".25;1;.25" dur="2.5s" repeatCount="indefinite"/></circle>
+</svg>

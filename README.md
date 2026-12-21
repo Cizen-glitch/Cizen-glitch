@@ -1,46 +1,82 @@
-<div align="left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-dark.svg" width="100%" alt="CIZEN — engineering useful software, elegant interfaces, and dependable systems">
+</picture>
 
-# Cizen
+<div align="center">
 
-### Building useful software, thoughtful interfaces, and systems that run reliably.
+<img src="./assets/terminal.svg" alt="Building websites, products and intelligent automation" width="100%">
 
-I'm focused on practical web products at the intersection of **education, productivity, business tools, and automation**. I care about the details people notice: clarity, speed, accessibility, and software that actually works.
+<br>
 
-Currently exploring better developer workflows, AI-assisted engineering, and reliable automation.
+<a href="https://web.dlcthelearningclub.in/"><img alt="DLC Learning Platform" src="https://img.shields.io/badge/DLC-Learning_Platform-111827?style=for-the-badge&logo=bookstack&logoColor=8ED5F9"></a>
+<a href="https://getwebsite.elitedigitaleducation.in/"><img alt="Elite Website Studio" src="https://img.shields.io/badge/Elite-Website_Studio-111827?style=for-the-badge&logo=googlechrome&logoColor=8ED5F9"></a>
+<a href="https://propertysuraksha.com/"><img alt="Property Suraksha" src="https://img.shields.io/badge/Property-Suraksha-111827?style=for-the-badge&logo=shield&logoColor=8ED5F9"></a>
 
 </div>
 
-## What I work on
+### / about
 
-**Web applications** — responsive interfaces, product flows, and user experiences that work across devices.  
-**Automation & integrations** — workflows connecting websites, analytics, payments, and business processes.  
-**Product operations** — improving real-world digital products from idea and implementation to iteration.
+I'm **Cizen**. I build real-world digital products across **learning, productivity, web experiences and business automation**. I care about the details: interfaces that feel effortless, systems that stay reliable, and workflows that remove repetitive work.
 
-## Selected work
+> Engineering is about making useful things actually work — then making them better.
 
-| Project | What it does | Status |
-| --- | --- | --- |
-| **ProgressXP** | Productivity, planning, study workflows, and progress tracking. | In development |
-| **DLC Learning Platform** | Digital learning experiences for English and competitive-exam preparation. [View platform](https://web.dlcthelearningclub.in/) | Active project |
-| **Elite Website Studio** | Managed business websites and reusable digital experiences. [View website](https://getwebsite.elitedigitaleducation.in/) | Active project |
-| **Property Suraksha** | Property-related registration and communication workflows. [View website](https://propertysuraksha.com/) | Active project |
+### / toolkit
 
-> Some of this work is part of commercial or team projects. Source code isn't necessarily public. Public repositories will showcase work I can share responsibly.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,git,github,vscode&theme=dark&perline=8" alt="HTML, CSS, JavaScript, PHP, WordPress, Git, GitHub, VS Code" />
+</div>
 
-## Tools & technologies
+| Build | Integrate | Improve |
+| :--- | :--- | :--- |
+| Web interfaces, WordPress, JavaScript & PHP | Webhooks, payment flows, event tracking & APIs | Responsive UX, performance, reliability & automation |
 
-`JavaScript` · `HTML` · `CSS` · `PHP` · `WordPress` · `Git` · `GitHub Actions` · `Web APIs` · `Analytics & event tracking` · `Automation`
+<sub>These are tools and technologies I've worked with, not a claim of expert-level proficiency in each.</sub>
 
-## How I build
+### / selected projects
 
-- Make the core experience useful before polishing the details.
-- Treat reliability, performance, and security as product features.
-- Document how a project works, not just what it looks like.
-- Use AI to accelerate engineering while keeping changes reviewable and testable.
+| Product | Purpose | Visit |
+| :--- | :--- | :--- |
+| **ProgressXP** | Productivity, study planning and progress tracking. | Product in development |
+| **DLC Learning Platform** | English learning and competitive-exam study experiences. | [Explore →](https://web.dlcthelearningclub.in/) |
+| **Elite Website Studio** | Managed business websites and reusable digital experiences. | [Explore →](https://getwebsite.elitedigitaleducation.in/) |
+| **Property Suraksha** | Property information and communication workflows. | [Explore →](https://propertysuraksha.com/) |
 
-## Connect
+*Some work is commercial or collaborative; source code is not necessarily public. The projects above are not all claimed to be independently developed from scratch.*
 
-**Portfolio / work:** [Elite Digital Education](https://getwebsite.elitedigitaleducation.in/)  
-**GitHub:** [@Cizen-glitch](https://github.com/Cizen-glitch)
+### / engineering signals
 
-<sub>Always learning. Building in public where practical.</sub>
+<div align="center">
+
+<img src="./assets/stats.svg" width="98%" alt="Generated repository activity overview">
+
+<img src="./assets/activity.svg" width="98%" alt="GitHub public contribution activity and animated snake visualization">
+
+</div>
+
+<sub>These graphics are updated from public GitHub data by a free scheduled workflow, when GitHub Actions is enabled. They may show a pending state before the first successful run.</sub>
+
+### / how this repository runs
+
+- **CI guardian** — checks source files and portfolio integrity.
+- **Issue router** — categorizes new issues with labels.
+- **Maintenance scout** — flags old unresolved issues without closing them.
+- **Profile engine** — refreshes the public activity graphics.
+- **Link and website sentry** — checks public URLs without modifying your sites.
+- **Dependabot** — proposes GitHub Actions updates for review.
+- **Agent playbooks** — reusable instructions for specialist coding agents. **No paid model is activated.**
+
+See [automation guide](./AUTOMATION.md) and [agent roles](./.github/agents/README.md). All code changes still require review; nothing automatically deploys to your commercial projects.
+
+### / principles
+
+<code>Ship thoughtfully.</code> &nbsp; <code>Automate carefully.</code> &nbsp; <code>Keep learning.</code> &nbsp; <code>Make it useful.</code>
+
+<div align="center">
+
+<a href="https://github.com/Cizen-glitch">GITHUB</a> · <a href="https://getwebsite.elitedigitaleducation.in/">WEBSITE</a> · <a href="https://github.com/Cizen-glitch/Cizen-glitch/tree/main/docs">PORTFOLIO SOURCE</a>
+
+<img src="./assets/footer.svg" width="100%" alt="CIZEN developer systems signoff">
+
+</div>

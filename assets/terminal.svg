@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="124" viewBox="0 0 1000 124">
+<rect width="1000" height="124" rx="14" fill="#101720" stroke="#263848" stroke-width="2"/>
+<circle cx="29" cy="24" r="5" fill="#EC6B6B"/><circle cx="48" cy="24" r="5" fill="#E3C270"/><circle cx="67" cy="24" r="5" fill="#7CC9A3"/>
+<text x="500" y="29" text-anchor="middle" fill="#7c8e9e" font-size="12" font-family="monospace">cizen / developer-terminal</text>
+<path d="M0 46H1000" stroke="#263848"/>
+<text x="30" y="82" fill="#85dec5" font-size="20" font-family="monospace">$</text>
+<text x="57" y="82" fill="#DCEAF2" font-size="18" font-family="monospace">currently building:</text>
+<g font-size="18" font-family="monospace" fill="#83badf">
+<text x="262" y="82">web applications<animate attributeName="opacity" values="1;1;0;0;0;0" keyTimes="0;.29;.33;.34;.98;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="262" y="82">thoughtful interfaces<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.32;.34;.64;.67;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="262" y="82">useful automations<animate attributeName="opacity" values="0;0;0;0;1;1" keyTimes="0;.32;.34;.65;.67;1" dur="12s" repeatCount="indefinite"/></text>
+</g>
+<rect x="506" y="64" width="9" height="23" fill="#8ab5bf"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="31" y="109" fill="#687f90" font-size="12" font-family="monospace">STATUS: BUILDING  //  NO HYPE, JUST WORK</text>
+</svg>
