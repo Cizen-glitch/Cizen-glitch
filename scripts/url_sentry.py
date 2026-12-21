@@ -5,6 +5,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 URLS = ["https://github.com/Cizen-glitch",
+        "http://progress-xp.elitedigitaleducation.in/",
         "https://web.dlcthelearningclub.in/",
         "https://getwebsite.elitedigitaleducation.in/",
         "https://propertysuraksha.com/"]

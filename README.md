@@ -10,6 +10,7 @@
 
 <br>
 
+<a href="http://progress-xp.elitedigitaleducation.in/"><img alt="ProgressXP" src="https://img.shields.io/badge/ProgressXP-Explore_App-111827?style=for-the-badge&logo=progress&logoColor=8ED5F9"></a>
 <a href="https://web.dlcthelearningclub.in/"><img alt="DLC Learning Platform" src="https://img.shields.io/badge/DLC-Learning_Platform-111827?style=for-the-badge&logo=bookstack&logoColor=8ED5F9"></a>
 <a href="https://getwebsite.elitedigitaleducation.in/"><img alt="Elite Website Studio" src="https://img.shields.io/badge/Elite-Website_Studio-111827?style=for-the-badge&logo=googlechrome&logoColor=8ED5F9"></a>
 <a href="https://propertysuraksha.com/"><img alt="Property Suraksha" src="https://img.shields.io/badge/Property-Suraksha-111827?style=for-the-badge&logo=shield&logoColor=8ED5F9"></a>
@@ -38,7 +39,7 @@ I'm **Cizen**. I build real-world digital products across **learning, productivi
 
 | Product | Purpose | Visit |
 | :--- | :--- | :--- |
-| **ProgressXP** | Productivity, study planning and progress tracking. | Product in development |
+| **ProgressXP** | Productivity, study planning and progress tracking. | [Explore →](http://progress-xp.elitedigitaleducation.in/) |
 | **DLC Learning Platform** | English learning and competitive-exam study experiences. | [Explore →](https://web.dlcthelearningclub.in/) |
 | **Elite Website Studio** | Managed business websites and reusable digital experiences. | [Explore →](https://getwebsite.elitedigitaleducation.in/) |
 | **Property Suraksha** | Property information and communication workflows. | [Explore →](https://propertysuraksha.com/) |

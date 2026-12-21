@@ -8,7 +8,7 @@
   var answers = {
     help: 'Available commands: help, about, projects, stack, principles, links, contact, clear',
     about: 'CIZEN builds practical digital products across web, education, productivity and automation.',
-    projects: '01 ProgressXP — productivity and learning (in development)\n02 DLC Learning Platform — web.dlcthelearningclub.in\n03 Elite Website Studio — getwebsite.elitedigitaleducation.in\n04 Property Suraksha — propertysuraksha.com',
+    projects: '01 ProgressXP — productivity and learning — progress-xp.elitedigitaleducation.in\n02 DLC Learning Platform — web.dlcthelearningclub.in\n03 Elite Website Studio — getwebsite.elitedigitaleducation.in\n04 Property Suraksha — propertysuraksha.com',
     stack: 'HTML · CSS · JavaScript · PHP · WordPress · Git · GitHub · APIs · Webhooks · Analytics',
     principles: 'Ship thoughtfully. Automate carefully. Keep learning. Make it useful.',
     links: 'GitHub: https://github.com/Cizen-glitch\nStudio: https://getwebsite.elitedigitaleducation.in/',
