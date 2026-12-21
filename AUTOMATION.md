@@ -36,3 +36,7 @@ The website source is located under docs/. GitHub Pages must be enabled manually
 ## Disable automation
 
 Actions > select a workflow > Disable workflow. Turn off Dependabot separately if desired.
+
+## No-AI Emergency Toolkit
+
+See [BOT-GUIDE.md](./BOT-GUIDE.md) for step-by-step instructions. This manual workflow builds UTMs, checks approved public project URLs or generates a downloadable static landing-page starter. It uses free Python and standard runners. It does not automate external client websites, purchase services, or require an AI model.

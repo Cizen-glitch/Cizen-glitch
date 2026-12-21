@@ -1,0 +1,53 @@
+name: No-AI Emergency Toolkit
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "What should the bot produce?"
+        required: true
+        type: choice
+        default: utm
+        options: [utm, audit, starter]
+      product:
+        description: "Which public project?"
+        required: true
+        type: choice
+        default: progressxp
+        options: [progressxp, dlc, elite, property]
+      campaign:
+        description: "Tracking campaign (letters/numbers/_/- only)"
+        required: true
+        type: string
+        default: github_launch
+      source:
+        description: "UTM source (letters/numbers/_/- only)"
+        required: true
+        type: string
+        default: github
+permissions:
+  contents: read
+jobs:
+  toolkit:
+    name: Run a useful tool without AI services
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout safe repository files
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Generate toolkit results
+        env:
+          TOOL_TASK: ${{ inputs.task }}
+          TOOL_PRODUCT: ${{ inputs.product }}
+          TOOL_CAMPAIGN: ${{ inputs.campaign }}
+          TOOL_SOURCE: ${{ inputs.source }}
+        run: |
+          python3 scripts/no_ai_toolkit.py --task "$TOOL_TASK" --product "$TOOL_PRODUCT" --campaign "$TOOL_CAMPAIGN" --source "$TOOL_SOURCE"
+      - name: Downloadable report, UTM CSV, or starter website ZIP
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: no-ai-toolkit-output
+          path: toolkit_output/
+          if-no-files-found: error
+          retention-days: 3

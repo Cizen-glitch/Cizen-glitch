@@ -58,6 +58,12 @@ I'm **Cizen**. I build real-world digital products across **learning, productivi
 
 <sub>These graphics are updated from public GitHub data by a free scheduled workflow, when GitHub Actions is enabled. They may show a pending state before the first successful run.</sub>
 
+### / no-AI tools
+
+**[Run the No-AI Emergency Toolkit](./BOT-GUIDE.md#2-your-new-no-ai-emergency-toolkit)** to generate tracked links, audit a public project homepage or download a basic editable landing-page ZIP — no model subscription needed.
+
+**New to GitHub?** Start with the **[step-by-step bot guide](./BOT-GUIDE.md)**.
+
 ### / how this repository runs
 
 - **CI guardian** — checks source files and portfolio integrity.
