@@ -1,0 +1,22 @@
+name: Release Notes Assistant
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  digest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Summarize release event in workflow results
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          echo "## Release Notes Assistant" >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$RELEASE_TAG" ]; then
+            echo "Release tag: $RELEASE_TAG" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Manual check: no release was modified." >> "$GITHUB_STEP_SUMMARY"
+          fi

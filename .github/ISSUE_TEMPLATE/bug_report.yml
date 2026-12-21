@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible problem in this repository
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post credentials, customer data or security vulnerabilities publicly."
+  - type: textarea
+    id: summary
+    attributes:
+      label: What's broken?
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
