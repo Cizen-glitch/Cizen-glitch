@@ -4,6 +4,10 @@
   <img src="./assets/hero-dark.svg" width="100%" alt="CIZEN — engineering useful software, elegant interfaces, and dependable systems">
 </picture>
 
+# Abdul Cizen Siddiqui
+
+**Digital marketer · WordPress developer · Web applications & automation**
+
 <div align="center">
 
 <img src="./assets/terminal.svg" alt="Building websites, products and intelligent automation" width="100%">
@@ -19,7 +23,11 @@
 
 ### / about
 
-I'm **Cizen**. I build real-world digital products across **learning, productivity, web experiences and business automation**. I care about the details: interfaces that feel effortless, systems that stay reliable, and workflows that remove repetitive work.
+I'm **Abdul Cizen Siddiqui**, also known as **Cizen** and **Cizen-glitch** on GitHub. I work on digital marketing, WordPress websites, landing pages and custom web applications through **Elite Digital Education / Elite Digital Insights**.
+
+My work connects **Meta Ads, lead generation and conversion tracking** with the websites and systems behind them. I build and improve digital products across **learning, productivity and business automation**, with a focus on clear interfaces and practical workflows.
+
+Find me on [LinkedIn](https://in.linkedin.com/in/abdul-cizen-siddiqui-99204a2b0) or explore [my website work](https://getwebsite.elitedigitaleducation.in/).
 
 > Engineering is about making useful things actually work — then making them better.
 
